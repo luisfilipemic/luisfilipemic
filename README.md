@@ -2,6 +2,12 @@
   <img src="./assets/hero.svg" width="100%" alt="Luiz Felipe Souza de Lima Silva — Eletrônica de Potência · Controle · Sistemas Embarcados">
 </div>
 
+<p align="center">
+  <a href="#repositórios"><img src="https://img.shields.io/badge/Ver_projetos-c4923a?style=for-the-badge" alt="Ver projetos"></a>
+  <a href="https://linceufpa.github.io/ConversoresCCCC/"><img src="https://img.shields.io/badge/Pesquisa-0f2629?style=for-the-badge" alt="Pesquisa"></a>
+  <a href="mailto:luisfilipemic@gmail.com"><img src="https://img.shields.io/badge/Contato-0f2629?style=for-the-badge&logo=gmail&logoColor=d7e0e0" alt="Contato"></a>
+</p>
+
 <br>
 
 Estudante de **Engenharia Elétrica** na **Universidade Federal do Pará**, com foco em **eletrônica de potência**, **controle digital** e **sistemas embarcados**. Trabalho na interseção entre teoria e bancada: modelo conversores chaveados, identifico sua dinâmica a partir de ensaios, projeto controladores e implemento tudo em firmware para DSPs da Texas Instruments. Uso Python e MATLAB para simular e analisar dados, e C para levar os algoritmos ao hardware.
@@ -45,11 +51,11 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 
 - [x] Identificação exploratória de um [motor-gerador](https://linceufpa.github.io/ConversoresCCCC/CC2CC/IdentificacaoMotorGerador/Motor%20Gerador%20Indentifica%C3%A7%C3%A3o.html) (ARX por mínimos quadrados)
 - [x] Plano de trabalho e proposta de [bancada reconfigurável na placa GaN](https://linceufpa.github.io/ConversoresCCCC/Buck/Ensaios/ConversoresCCPlacaGaN/index.html)
-- [x] Fundamentação teórica
-- [x] Montagem da bancada
-- [x] Modelagem dos conversores
-- [x] Identificação de sistemas
-- [x] Projeto e ensaio dos controladores
+- [ ] Fundamentação teórica
+- [ ] Montagem da bancada
+- [ ] Modelagem dos conversores
+- [ ] Identificação de sistemas
+- [ ] Projeto e ensaio dos controladores
 
 <img src="./assets/divisor.svg" width="100%">
 
