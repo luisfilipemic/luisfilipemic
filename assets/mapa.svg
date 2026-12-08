@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1480" width="1200" height="1480" xmlns:c2pa="http://c2pa.org/manifest">
+<defs><pattern id="gr" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#163236" stroke-width="1"/></pattern></defs><rect width="1200" height="1480" rx="18" fill="#0f2629"/><rect width="1200" height="1480" rx="18" fill="url(#gr)"/>
+<circle cx="600" cy="700" r="150" fill="none" stroke="#163236" stroke-width="2"/><circle cx="600" cy="700" r="90" fill="none" stroke="#163236" stroke-width="1.5" stroke-dasharray="4 6"/>
+<g stroke="#2b4a4e" stroke-width="2" fill="none"><path d="M470,640 H530 M560,640 H600 M600,640 c6,-12 12,-12 18,0 c6,-12 12,-12 18,0 c6,-12 12,-12 18,0 c6,-12 12,-12 18,0 H730 V760 H470 Z"/><path d="M530,628 L560,640 M565,700 V760 M552,700 H578 M565,700 L555,690 M565,700 L575,690 M680,700 V760 M668,700 H692 M668,708 H692"/><path d="M565,640 V700"/></g>
+<text x="600" y="882" font-size="12" letter-spacing="3" fill="#7f9a9b" text-anchor="middle" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">UFPA · TUCURUÍ – PA</text>
+<path d="M548,110 C35,150 193,593 629,753 S1284,960 590,990" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="629" cy="753" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C-4,150 193,436 701,596 S1271,1010 590,1040" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="701" cy="596" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C-4,150 110,455 696,615 S1256,1035 590,1065" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="696" cy="615" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C-34,150 114,433 618,593 S1308,1060 590,1090" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="618" cy="593" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C36,150 97,465 664,625 S1266,1110 590,1140" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="664" cy="625" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C45,150 105,430 510,590 S1210,1135 590,1165" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="510" cy="590" r="2.6" fill="#e9a35d"/>
+<path d="M548,110 C-25,150 195,622 716,782 S1255,1160 590,1190" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="716" cy="782" r="2.6" fill="#e9a35d"/>
+<path d="M548,133 C53,173 163,475 643,635 S1315,960 590,990" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="643" cy="635" r="2.6" fill="#e9a35d"/>
+<path d="M548,133 C-17,173 100,496 694,656 S1200,985 590,1015" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="694" cy="656" r="2.6" fill="#e9a35d"/>
+<path d="M548,133 C12,173 80,496 496,656 S1275,1010 590,1040" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="496" cy="656" r="2.6" fill="#e9a35d"/>
+<path d="M548,156 C38,196 138,498 561,658 S1224,1035 590,1065" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="561" cy="658" r="2.6" fill="#e9a35d"/>
+<path d="M548,156 C-53,196 197,585 595,745 S1183,1060 590,1090" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="595" cy="745" r="2.6" fill="#e9a35d"/>
+<path d="M548,156 C-58,196 175,616 660,776 S1231,1110 590,1140" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="660" cy="776" r="2.6" fill="#e9a35d"/>
+<path d="M548,156 C-54,196 102,432 619,592 S1314,1135 590,1165" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="619" cy="592" r="2.6" fill="#e9a35d"/>
+<path d="M548,156 C52,196 193,596 527,756 S1228,1160 590,1190" stroke="#e9a35d" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="527" cy="756" r="2.6" fill="#e9a35d"/>
+<path d="M548,179 C33,219 93,545 565,705 S1285,960 590,990" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="565" cy="705" r="2.6" fill="#b48ae6"/>
+<path d="M548,179 C-56,219 193,619 671,779 S1193,1060 590,1090" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="671" cy="779" r="2.6" fill="#b48ae6"/>
+<path d="M548,202 C50,242 121,564 562,724 S1309,960 590,990" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="562" cy="724" r="2.6" fill="#b48ae6"/>
+<path d="M548,202 C-22,242 101,499 611,659 S1191,985 590,1015" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="611" cy="659" r="2.6" fill="#b48ae6"/>
+<path d="M548,202 C60,242 99,582 516,742 S1187,1060 590,1090" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="516" cy="742" r="2.6" fill="#b48ae6"/>
+<path d="M548,225 C-11,265 108,547 717,707 S1263,960 590,990" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="717" cy="707" r="2.6" fill="#b48ae6"/>
+<path d="M548,225 C-9,265 87,530 678,690 S1308,985 590,1015" stroke="#b48ae6" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="678" cy="690" r="2.6" fill="#b48ae6"/>
+<path d="M548,248 C41,288 96,539 488,699 S1282,960 590,990" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="488" cy="699" r="2.6" fill="#5fa8e8"/>
+<path d="M548,248 C35,288 93,569 708,729 S1241,985 590,1015" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="708" cy="729" r="2.6" fill="#5fa8e8"/>
+<path d="M548,248 C-25,288 134,616 516,776 S1320,1085 590,1115" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="516" cy="776" r="2.6" fill="#5fa8e8"/>
+<path d="M548,271 C-6,311 139,645 685,805 S1282,960 590,990" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="685" cy="805" r="2.6" fill="#5fa8e8"/>
+<path d="M548,271 C-12,311 98,494 595,654 S1233,985 590,1015" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="595" cy="654" r="2.6" fill="#5fa8e8"/>
+<path d="M548,271 C15,311 140,641 717,801 S1227,1085 590,1115" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="717" cy="801" r="2.6" fill="#5fa8e8"/>
+<path d="M548,294 C34,334 184,490 501,650 S1231,960 590,990" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="501" cy="650" r="2.6" fill="#5fa8e8"/>
+<path d="M548,294 C23,334 160,600 669,760 S1286,985 590,1015" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="669" cy="760" r="2.6" fill="#5fa8e8"/>
+<path d="M548,294 C-26,334 138,585 567,745 S1288,1085 590,1115" stroke="#5fa8e8" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="567" cy="745" r="2.6" fill="#5fa8e8"/>
+<path d="M548,317 C53,357 158,495 646,655 S1261,960 590,990" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="646" cy="655" r="2.6" fill="#6fd39a"/>
+<path d="M548,317 C-30,357 161,550 483,710 S1245,985 590,1015" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="483" cy="710" r="2.6" fill="#6fd39a"/>
+<path d="M548,317 C36,357 122,572 676,732 S1270,1010 590,1040" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="676" cy="732" r="2.6" fill="#6fd39a"/>
+<path d="M548,317 C-18,357 181,612 657,772 S1302,1035 590,1065" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="657" cy="772" r="2.6" fill="#6fd39a"/>
+<path d="M548,340 C55,380 142,645 645,805 S1254,960 590,990" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="645" cy="805" r="2.6" fill="#6fd39a"/>
+<path d="M548,340 C52,380 137,614 520,774 S1277,985 590,1015" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="520" cy="774" r="2.6" fill="#6fd39a"/>
+<path d="M548,363 C-39,403 174,591 653,751 S1261,960 590,990" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="653" cy="751" r="2.6" fill="#6fd39a"/>
+<path d="M548,363 C15,403 173,523 640,683 S1269,985 590,1015" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="640" cy="683" r="2.6" fill="#6fd39a"/>
+<path d="M548,386 C-41,426 133,436 653,596 S1271,960 590,990" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="653" cy="596" r="2.6" fill="#6fd39a"/>
+<path d="M548,386 C16,426 85,581 533,741 S1246,985 590,1015" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="533" cy="741" r="2.6" fill="#6fd39a"/>
+<path d="M548,409 C-44,449 118,442 534,602 S1205,960 590,990" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="534" cy="602" r="2.6" fill="#6fd39a"/>
+<path d="M548,409 C-4,449 126,438 526,598 S1266,985 590,1015" stroke="#6fd39a" stroke-opacity="0.75" stroke-width="1.3" fill="none"/>
+<circle cx="526" cy="598" r="2.6" fill="#6fd39a"/>
+<text x="640" y="80" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">COMPETÊNCIAS</text><text x="800" y="80" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">ÁREA</text><text x="910" y="80" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">APLICAÇÃO</text>
+<rect x="556" y="101" width="10" height="10" fill="#e8708f"/>
+<rect x="570" y="101" width="10" height="10" fill="#c4923a"/>
+<rect x="584" y="101" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="101" width="10" height="10" fill="#e9a35d"/>
+<text x="640" y="110" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Python</text><text x="800" y="110" font-size="12" fill="#e9a35d" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Software</text><text x="910" y="110" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">análise de dados · ensaios</text>
+<rect x="556" y="124" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="124" width="10" height="10" fill="#e9a35d"/>
+<text x="640" y="133" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">MATLAB</text><text x="800" y="133" font-size="12" fill="#e9a35d" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Software</text><text x="910" y="133" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">identificação · controle</text>
+<rect x="556" y="147" width="10" height="10" fill="#e8708f"/>
+<rect x="570" y="147" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="147" width="10" height="10" fill="#e9a35d"/>
+<text x="640" y="156" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Jupyter</text><text x="800" y="156" font-size="12" fill="#e9a35d" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Software</text><text x="910" y="156" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">notebooks de estudo</text>
+<rect x="556" y="170" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="170" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="170" width="10" height="10" fill="#b48ae6"/>
+<text x="640" y="179" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">sympy</text><text x="800" y="179" font-size="12" fill="#b48ae6" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Modelagem</text><text x="910" y="179" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">modelagem simbólica</text>
+<rect x="556" y="193" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="193" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="193" width="10" height="10" fill="#b48ae6"/>
+<text x="640" y="202" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Modelo médio</text><text x="800" y="202" font-size="12" fill="#b48ae6" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Modelagem</text><text x="910" y="202" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">conversores chaveados</text>
+<rect x="556" y="216" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="216" width="10" height="10" fill="#b48ae6"/>
+<text x="640" y="225" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Pequenos sinais</text><text x="800" y="225" font-size="12" fill="#b48ae6" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Modelagem</text><text x="910" y="225" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">funções de transferência</text>
+<rect x="556" y="239" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="239" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="239" width="10" height="10" fill="#5fa8e8"/>
+<text x="640" y="248" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">C embarcado</text><text x="800" y="248" font-size="12" fill="#5fa8e8" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Embarcados</text><text x="910" y="248" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">firmware de controle</text>
+<rect x="556" y="262" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="262" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="262" width="10" height="10" fill="#5fa8e8"/>
+<text x="640" y="271" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Code Composer</text><text x="800" y="271" font-size="12" fill="#5fa8e8" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Embarcados</text><text x="910" y="271" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">projetos TI C2000</text>
+<rect x="556" y="285" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="285" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="285" width="10" height="10" fill="#5fa8e8"/>
+<text x="640" y="294" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">PWM · ADC</text><text x="800" y="294" font-size="12" fill="#5fa8e8" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Embarcados</text><text x="910" y="294" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">atuação e medição</text>
+<rect x="556" y="308" width="10" height="10" fill="#c4923a"/>
+<rect x="570" y="308" width="10" height="10" fill="#62d0d0"/>
+<rect x="618" y="308" width="10" height="10" fill="#6fd39a"/>
+<text x="640" y="317" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Identificação ARX</text><text x="800" y="317" font-size="12" fill="#6fd39a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text><text x="910" y="317" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">modelos a partir de ensaios</text>
+<rect x="556" y="331" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="331" width="10" height="10" fill="#6fd39a"/>
+<text x="640" y="340" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">PRBS</text><text x="800" y="340" font-size="12" fill="#6fd39a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text><text x="910" y="340" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">sinais de excitação</text>
+<rect x="556" y="354" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="354" width="10" height="10" fill="#6fd39a"/>
+<text x="640" y="363" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle PI</text><text x="800" y="363" font-size="12" fill="#6fd39a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text><text x="910" y="363" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">malha fechada</text>
+<rect x="556" y="377" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="377" width="10" height="10" fill="#6fd39a"/>
+<text x="640" y="386" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle RST</text><text x="800" y="386" font-size="12" fill="#6fd39a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text><text x="910" y="386" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">controle digital</text>
+<rect x="556" y="400" width="10" height="10" fill="#c4923a"/>
+<rect x="618" y="400" width="10" height="10" fill="#6fd39a"/>
+<text x="640" y="409" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">VRFT</text><text x="800" y="409" font-size="12" fill="#6fd39a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text><text x="910" y="409" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">controle por dados</text>
+<text x="60" y="960" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">PROJETOS</text><text x="245" y="960" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">TIPO</text><text x="340" y="960" font-size="11" letter-spacing="3" fill="#7f9a9b" style="font-family:'SFMono-Regular',Consolas,Menlo,monospace">DETALHE</text>
+<text x="60" y="990" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Conversores CC-CC</text><text x="245" y="990" font-size="12" fill="#c4923a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Pesquisa</text><text x="340" y="990" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Buck · Boost · Buck-Boost</text>
+<rect x="510" y="981" width="10" height="10" fill="#c4923a"/>
+<rect x="528" y="981" width="10" height="10" fill="#6fd39a" fill-opacity="0.85"/>
+<rect x="542" y="981" width="10" height="10" fill="#5fa8e8" fill-opacity="0.85"/>
+<rect x="556" y="981" width="10" height="10" fill="#b48ae6" fill-opacity="0.85"/>
+<rect x="570" y="981" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1015" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Bancada GaN</text><text x="245" y="1015" font-size="12" fill="#c4923a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Pesquisa</text><text x="340" y="1015" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">BOOSTXL-3PHGANINV</text>
+<rect x="510" y="1006" width="10" height="10" fill="#c4923a"/>
+<rect x="528" y="1006" width="10" height="10" fill="#6fd39a" fill-opacity="0.85"/>
+<rect x="542" y="1006" width="10" height="10" fill="#5fa8e8" fill-opacity="0.85"/>
+<rect x="556" y="1006" width="10" height="10" fill="#b48ae6" fill-opacity="0.85"/>
+<rect x="570" y="1006" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1040" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Motor-gerador</text><text x="245" y="1040" font-size="12" fill="#c4923a" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Pesquisa</text><text x="340" y="1040" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">identificação ARX</text>
+<rect x="510" y="1031" width="10" height="10" fill="#c4923a"/>
+<rect x="528" y="1031" width="10" height="10" fill="#6fd39a" fill-opacity="0.85"/>
+<rect x="542" y="1031" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1065" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">DataDriveMG</text><text x="245" y="1065" font-size="12" fill="#62d0d0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Projeto</text><text x="340" y="1065" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">motor-gerador de bancada</text>
+<rect x="510" y="1056" width="10" height="10" fill="#62d0d0"/>
+<rect x="528" y="1056" width="10" height="10" fill="#6fd39a" fill-opacity="0.85"/>
+<rect x="542" y="1056" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1090" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">DataDrive_Conv</text><text x="245" y="1090" font-size="12" fill="#62d0d0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Projeto</text><text x="340" y="1090" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">conversores de potência</text>
+<rect x="510" y="1081" width="10" height="10" fill="#62d0d0"/>
+<rect x="528" y="1081" width="10" height="10" fill="#b48ae6" fill-opacity="0.85"/>
+<rect x="542" y="1081" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1115" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">DSPc2000-Texas</text><text x="245" y="1115" font-size="12" fill="#62d0d0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Projeto</text><text x="340" y="1115" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">códigos para o C2000</text>
+<rect x="510" y="1106" width="10" height="10" fill="#62d0d0"/>
+<rect x="528" y="1106" width="10" height="10" fill="#5fa8e8" fill-opacity="0.85"/>
+<text x="60" y="1140" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Sistemas Digitais I</text><text x="245" y="1140" font-size="12" fill="#e8708f" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Disciplina</text><text x="340" y="1140" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">UFPA</text>
+<rect x="510" y="1131" width="10" height="10" fill="#e8708f"/>
+<rect x="528" y="1131" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1165" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">TLP</text><text x="245" y="1165" font-size="12" fill="#e8708f" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Disciplina</text><text x="340" y="1165" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">UFPA</text>
+<rect x="510" y="1156" width="10" height="10" fill="#e8708f"/>
+<rect x="528" y="1156" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<text x="60" y="1190" font-size="14" font-weight="700" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Funções Especiais</text><text x="245" y="1190" font-size="12" fill="#e8708f" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Disciplina</text><text x="340" y="1190" font-size="12" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">UFPA</text>
+<rect x="510" y="1181" width="10" height="10" fill="#e8708f"/>
+<rect x="528" y="1181" width="10" height="10" fill="#e9a35d" fill-opacity="0.85"/>
+<line x1="60" y1="1270" x2="1140" y2="1270" stroke="#163236" stroke-width="2"/>
+<text x="60" y="1325" font-size="40" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif"><tspan fill="#c4923a" font-weight="700">T</tspan>rajetória em</text>
+<text x="60" y="1372" font-size="40" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif"><tspan fill="#c4923a" font-weight="700">E</tspan>ngenharia Elétrica</text>
+<text x="60" y="1410" font-size="13" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Cada linha liga uma competência aos projetos em que foi aplicada.</text>
+<text x="60" y="1430" font-size="13" fill="#7f9a9b" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Os quadrados resumem as áreas envolvidas em cada item.</text>
+<rect x="820" y="1300" width="12" height="12" fill="#e9a35d"/><text x="842" y="1310" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Software</text>
+<rect x="990" y="1300" width="12" height="12" fill="#5fa8e8"/><text x="1012" y="1310" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Embarcados</text>
+<rect x="820" y="1328" width="12" height="12" fill="#b48ae6"/><text x="842" y="1338" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Modelagem</text>
+<rect x="990" y="1328" width="12" height="12" fill="#6fd39a"/><text x="1012" y="1338" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Controle</text>
+<rect x="820" y="1356" width="12" height="12" fill="#c4923a"/><text x="842" y="1366" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Pesquisa</text>
+<rect x="990" y="1356" width="12" height="12" fill="#e8708f"/><text x="1012" y="1366" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Disciplina</text>
+<rect x="820" y="1384" width="12" height="12" fill="#62d0d0"/><text x="842" y="1394" font-size="13" fill="#d7e0e0" style="font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif">Projeto</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjZjBjNzNlMi0wMmMwLTRiMmQtOWI3MC0wNDQ2MzEyYWQxY2YAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaElP+S2i1lcr5zlfZPFDk6AAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoxMTFkNTgzNS1iYjg3LTQ5ZGYtODI2MC1kNjcwMzQ4N2MyMmJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoX5s8oNsRkjB5Ts8MgqkZdQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggIB6VrjB8TMBnxi6EGLI14tpdD/Gg3ysUMPImL41sG5SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA9UfhddVsGzdf0DshpqDEAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIByum6PGVKrK2Ts/eYIRuJ5qjgxcBlQwxpl71QqtNF0nZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWmaZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmNmMGM3M2UyLTAyYzAtNGIyZC05YjcwLTA0NDYzMTJhZDFjZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFjNjg0OTc0LWQ1NTEtNDc2NC04NDBiLWMzNDg3ODYzODM4NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAgHpWuMHxMwGfGLoQYsjXi2l0P8aDfKxQw8iYvjWwblKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjJqByWuzZ8JT/0zMDMpFEQr3M2V5jeGsb3TMZPuVzxGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggxYJI8TbGalMTESFTognTUAZBo2AGBKXf5jByO2DoIQt0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHb4TKBBNFQcmufHujni8Bs9OAe9GdVXW92mnsGh+vXvqbVEXEr+ToKu3/MwuOqv1OE9DlHHE7oIJGPibVHTjx0=</c2pa:manifest></metadata></svg>
