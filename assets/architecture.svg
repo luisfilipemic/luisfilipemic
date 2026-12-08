@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <rect width="1200" height="360" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2" />
+
+  <text x="60" y="45" fill="#8b949e" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">ARQUITETURA DE MALHA FECHADA &amp; IDENTIFICAÇÃO EM TEMPO REAL</text>
+
+  
+  <path d="M 120 180 L 1080 180" stroke="#30363d" stroke-width="3" stroke-dasharray="6,6" />
+
+  
+  <circle cx="150" cy="180" r="32" fill="#161b22" stroke="#58a6ff" stroke-width="2" />
+  <text x="150" y="175" fill="#58a6ff" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">SINAL</text>
+  <text x="150" y="190" fill="#f0f6fc" font-family="sans-serif" font-size="12" font-weight="bold" text-anchor="middle">PRBS / Ref</text>
+
+  
+  <rect x="280" y="125" width="180" height="110" rx="10" fill="#161b22" stroke="#1f6feb" stroke-width="2" />
+  <text x="370" y="155" fill="#58a6ff" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">TI C2000 DSP</text>
+  <text x="370" y="175" fill="#8b949e" font-family="sans-serif" font-size="11" text-anchor="middle">TMS320F28379D</text>
+  <rect x="310" y="192" width="120" height="24" rx="4" fill="#21262d" />
+  <text x="370" y="208" fill="#3fb950" font-family="sans-serif" font-size="11" font-weight="600" text-anchor="middle">Controlador RST / PI</text>
+
+  
+  <rect x="540" y="125" width="180" height="110" rx="10" fill="#161b22" stroke="#d29922" stroke-width="2" />
+  <text x="630" y="155" fill="#d29922" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Gate Driver &amp; PWM</text>
+  <text x="630" y="175" fill="#8b949e" font-family="sans-serif" font-size="11" text-anchor="middle">IR2104 / ePWM 20kHz</text>
+  <rect x="570" y="192" width="120" height="24" rx="4" fill="#21262d" />
+  <text x="630" y="208" fill="#f0f6fc" font-family="sans-serif" font-size="11" text-anchor="middle">BOOSTXL-3PHGANINV</text>
+
+  
+  <rect x="800" y="125" width="180" height="110" rx="10" fill="#161b22" stroke="#f85149" stroke-width="2" />
+  <text x="890" y="155" fill="#f85149" font-family="sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Conversor CC-CC</text>
+  <text x="890" y="175" fill="#8b949e" font-family="sans-serif" font-size="11" text-anchor="middle">Planta Buck / Boost</text>
+  <rect x="830" y="192" width="120" height="24" rx="4" fill="#21262d" />
+  <text x="890" y="208" fill="#f0f6fc" font-family="sans-serif" font-size="11" text-anchor="middle">V_in = 30V | V_out</text>
+
+  
+  <path d="M 890 235 L 890 290 L 370 290 L 370 235" fill="none" stroke="#3fb950" stroke-width="2" stroke-dasharray="4,4" />
+  <rect x="580" y="275" width="100" height="28" rx="6" fill="#161b22" stroke="#3fb950" />
+  <text x="630" y="293" fill="#3fb950" font-family="sans-serif" font-size="11" font-weight="bold" text-anchor="middle">ADC Ts = 50µs</text>
+</svg>
