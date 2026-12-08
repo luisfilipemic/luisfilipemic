@@ -10,9 +10,9 @@
 
 <br>
 
-Estudante de **Engenharia Elétrica** na **Universidade Federal do Pará**, com foco em **eletrônica de potência**, **controle digital** e **sistemas embarcados**. Trabalho na interseção entre teoria e bancada: modelo conversores chaveados, identifico sua dinâmica a partir de ensaios, projeto controladores e implemento tudo em firmware para DSPs da Texas Instruments. Uso Python e MATLAB para simular e analisar dados, e C para levar os algoritmos ao hardware.
+Estudante de **Engenharia Elétrica** na **Universidade Federal do Pará**, com foco em **eletrônica de potência**, **controle digital** e **sistemas embarcados**. 
 
-**Áreas de interesse:** conversores CC-CC · identificação de sistemas · controle clássico e baseado em dados · firmware para C2000
+**Áreas de interesse:** eletrônica de potência · identificação de sistemas · controle clássico e baseado em dados · firmware para C2000
 
 <img src="./assets/divisor.svg" width="100%">
 
