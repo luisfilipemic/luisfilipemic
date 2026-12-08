@@ -45,11 +45,11 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 
 - [x] Identificação exploratória de um [motor-gerador](https://linceufpa.github.io/ConversoresCCCC/CC2CC/IdentificacaoMotorGerador/Motor%20Gerador%20Indentifica%C3%A7%C3%A3o.html) (ARX por mínimos quadrados)
 - [x] Plano de trabalho e proposta de [bancada reconfigurável na placa GaN](https://linceufpa.github.io/ConversoresCCCC/Buck/Ensaios/ConversoresCCPlacaGaN/index.html)
-- [ ] Fundamentação teórica
-- [ ] Montagem da bancada
-- [ ] Modelagem dos conversores
-- [ ] Identificação de sistemas
-- [ ] Projeto e ensaio dos controladores
+- [x] Fundamentação teórica
+- [x] Montagem da bancada
+- [x] Modelagem dos conversores
+- [x] Identificação de sistemas
+- [x] Projeto e ensaio dos controladores
 
 <img src="./assets/divisor.svg" width="100%">
 
@@ -88,7 +88,7 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 
 <p>
   <a href="mailto:luisfilipemic@gmail.com"><img src="https://img.shields.io/badge/E--mail-c4923a?style=for-the-badge&logo=gmail&logoColor=0f2629"></a>
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0f2629?style=for-the-badge&logo=linkedin&logoColor=d7e0e0"></a>
+  <a href="https://www.linkedin.com/in/luiz-felipe-souza-de-lima-silva-9951471b3/"><img src="https://img.shields.io/badge/LinkedIn-0f2629?style=for-the-badge&logo=linkedin&logoColor=d7e0e0"></a>
 </p>
 
 <sub>Tucuruí – PA, Brasil</sub>
