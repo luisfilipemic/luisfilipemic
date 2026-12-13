@@ -71,12 +71,12 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**DataDriveMG**](https://github.com/luisfilipemic/DataDriveMG) | Códigos do motor-gerador de bancada | `Python` `Jupyter` |
-| [**DataDrive_Conv**](https://github.com/luisfilipemic/DataDrive_Conv) | Estudos de conversores de potência | `Python` `Jupyter` |
-| [**DSPc2000-Texas**](https://github.com/luisfilipemic/DSPc2000-Texas) | Códigos e materiais de apoio para o DSP C2000 | `C` `CCS` |
-| [**Digitais1_disciplina**](https://github.com/luisfilipemic/Digitais1_disciplina) | Sistemas Digitais I | `Jupyter` |
-| [**TLP_DISCIPLINA**](https://github.com/luisfilipemic/TLP_DISCIPLINA) | Conteúdos e exercícios da disciplina | `Jupyter` |
-| [**Funções Especiais**](https://github.com/luisfilipemic/Fun--es-Especiais) | Matemática aplicada à engenharia | `Jupyter` |
+| [**datadrive-motor-gerador**](https://github.com/luisfilipemic/datadrive-motor-gerador) | Códigos do motor-gerador de bancada | `Python` `Jupyter` |
+| [**datadrive-conversores**](https://github.com/luisfilipemic/datadrive-conversores) | Estudos de conversores de potência | `Python` `Jupyter` |
+| [**dsp-c2000-texas**](https://github.com/luisfilipemic/dsp-c2000-texas) | Códigos e materiais de apoio para o DSP C2000 | `C` `CCS` |
+| [**sistemas-digitais-1**](https://github.com/luisfilipemic/sistemas-digitais-1) | Sistemas Digitais I | `Jupyter` |
+| [**tlp**](https://github.com/luisfilipemic/tlp) | Conteúdos e exercícios da disciplina | `Jupyter` |
+| [**Funções Especiais**](https://github.com/luisfilipemic/funcoes-especiais) | Matemática aplicada à engenharia | `Jupyter` |
 
 ## Ferramentas
 
