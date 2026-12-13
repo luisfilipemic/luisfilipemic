@@ -76,7 +76,8 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 | [**dsp-c2000-texas**](https://github.com/luisfilipemic/dsp-c2000-texas) | Códigos e materiais de apoio para o DSP C2000 | `C` `CCS` |
 | [**sistemas-digitais-1**](https://github.com/luisfilipemic/sistemas-digitais-1) | Sistemas Digitais I | `Jupyter` |
 | [**tlp**](https://github.com/luisfilipemic/tlp) | Conteúdos e exercícios da disciplina | `Jupyter` |
-| [**Funções Especiais**](https://github.com/luisfilipemic/funcoes-especiais) | Matemática aplicada à engenharia | `Jupyter` |
+| [**Funções Especiais**](https://github.com/luisfilipemic/funcoes-especiais) | Matemática aplicada à engenharia | `MATLAB` |
+| [**variaveis-complexas**](https://github.com/luisfilipemic/variaveis-complexas) | Funções de variáveis complexas | `PDF` |
 
 ## Ferramentas
 
