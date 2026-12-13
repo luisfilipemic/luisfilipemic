@@ -95,7 +95,7 @@ Estudo da modelagem, identificação e controle de três topologias de conversor
 
 <p>
   <a href="mailto:luisfilipemic@gmail.com"><img src="https://img.shields.io/badge/E--mail-c4923a?style=for-the-badge&logo=gmail&logoColor=0f2629"></a>
-  <a href="https://www.linkedin.com/in/luiz-felipe-souza-de-lima-silva-9951471b3/"><img src="https://img.shields.io/badge/LinkedIn-0f2629?style=for-the-badge&logo=linkedin&logoColor=d7e0e0"></a>
+  <a href="https://www.linkedin.com/in/luiz-felipe-souza-de-lima-silva/"><img src="https://img.shields.io/badge/LinkedIn-0f2629?style=for-the-badge&logo=linkedin&logoColor=d7e0e0"></a>
 </p>
 
 <sub>Tucuruí – PA, Brasil</sub>
